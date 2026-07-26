@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INVITATIONAL — The Next Generation of Competitive Play</title>
+<meta name="description" content="INVITATIONAL — esports tournaments, live matches and broadcasts across Valorant, Rainbow Six Siege, Overwatch, Marvel Rivals, The Finals and more.">
+<link rel="icon" href="assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="stage" id="stage">
+
+  <!-- ---------------------------- nav ---------------------------- -->
+  <header class="topbar">
+    <div class="topbar__bg"></div>
+
+    <a class="brand" href="#home" aria-label="Invitational home">
+      <img class="brand__mark" src="assets/logo-mark.png" alt="">
+      <span class="brand__word">invitational</span>
+    </a>
+
+    <span class="topbar__rule" aria-hidden="true"></span>
+
+    <nav class="mainnav" aria-label="Main">
+      <a href="#home" class="mainnav__link is-current">HOME</a>
+      <a href="#tournaments" class="mainnav__link">TOURNAMENTS</a>
+      <a href="#games" class="mainnav__link">GAMES</a>
+      <a href="#schedule" class="mainnav__link">SCHEDULE</a>
+      <a href="#news" class="mainnav__link mainnav__link--news">NEWS</a>
+    </nav>
+
+    <div class="lang">
+      <button class="pill pill--lang" type="button" id="langBtn" aria-haspopup="listbox" aria-expanded="false">
+        <span class="pill__label">EN</span>
+        <svg class="pill__chev" viewBox="0 0 18 10" aria-hidden="true"><path d="M1 1l8 8 8-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <ul class="lang__menu" id="langMenu" role="listbox" hidden>
+        <li role="option" tabindex="0" aria-selected="true">EN</li>
+        <li role="option" tabindex="0" aria-selected="false">ES</li>
+        <li role="option" tabindex="0" aria-selected="false">PT</li>
+        <li role="option" tabindex="0" aria-selected="false">FR</li>
+        <li role="option" tabindex="0" aria-selected="false">DE</li>
+        <li role="option" tabindex="0" aria-selected="false">JA</li>
+      </ul>
+    </div>
+
+    <form class="pill pill--search" id="searchForm" role="search" action="#" novalidate>
+      <label class="sr-only" for="searchInput">Search</label>
+      <input class="pill__input" id="searchInput" name="q" type="search" placeholder="SEARCH" autocomplete="off">
+      <button class="pill__icon" type="submit" aria-label="Search">
+        <svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="7.4" cy="7.4" r="5.6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11.7 11.7L16.4 16.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </form>
+
+    <button class="pill pill--signin" type="button" data-modal="signin">SIGN IN</button>
+
+    <button class="burger" type="button" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="main">
+
+  <!-- ============================ HERO ============================ -->
+  <section class="sec sec--hero" id="home">
+    <div class="hero-media" aria-hidden="true">
+      <img class="hero-photo is-active" src="assets/hero-stage.png" alt="" data-slide="0">
+      <img class="hero-photo" src="assets/game-fortnite.png" alt="" data-slide="1">
+      <img class="hero-photo" src="assets/game-rainbow-six.png" alt="" data-slide="2">
+      <img class="hero-photo" src="assets/game-halo-infinite.png" alt="" data-slide="3">
+      <img class="hero-photo" src="assets/game-the-finals.png" alt="" data-slide="4">
+    </div>
+    <img class="hero-fade" src="assets/fade.png" alt="" aria-hidden="true">
+
+    <h1 class="hero-title">THE NEXT<br>GENERATION OF<br>COMPETITVE PLAY</h1>
+
+    <div class="hero-dots" role="tablist" aria-label="Featured">
+      <button class="hero-dot is-active" role="tab" aria-selected="true"  aria-label="Slide 1" data-slide="0"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 2" data-slide="1"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 3" data-slide="2"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 4" data-slide="3"></button>
+      <button class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 5" data-slide="4"></button>
+    </div>
+  </section>
+
+  <!-- ====================== UPCOMING MATCHES ====================== -->
+  <section class="sec sec--matches" id="schedule" aria-labelledby="matchesTitle">
+    <h2 class="sec__title" id="matchesTitle">UPCOMING MATCHES (SCROLL WHEEL)</h2>
+
+    <div class="matches">
+      <div class="matches__track" id="matchTrack" tabindex="0" role="group" aria-label="Upcoming matches, scroll horizontally">
+        <!-- match cards injected by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== LIVE TOURNAMENTS ====================== -->
+  <section class="sec sec--tournaments" id="tournaments" aria-labelledby="tourTitle">
+    <h2 class="sec__title" id="tourTitle">LIVE TOURNAMENTS</h2>
+
+    <article class="tcard tcard--a">
+      <div class="tcard__media">
+        <img src="assets/overwatch.png" alt="Overwatch heroes charging into battle">
+      </div>
+      <img class="tcard__watermark" src="assets/logo-mark.png" alt="" aria-hidden="true">
+      <h3 class="tcard__title">SEASON 0 OVERWATCH</h3>
+      <p class="tcard__desc">SEASON 0 OVERWATCH DESCRIPTION PLACEHOLDER FOR LONG<br>DESCRIPTION 2 LINES LONG</p>
+      <p class="tcard__label">DETAILS</p>
+      <p class="tcard__meta">ENTRY FEE $50, PRIZE POOL $1,500,</p>
+      <button class="btn-register" type="button" data-modal="register" data-tournament="Season 0 Overwatch">REGISTER</button>
+    </article>
+
+    <article class="tcard tcard--b">
+      <div class="tcard__media">
+        <img src="assets/marvel-rivals.png" alt="Soldier advancing through smoke">
+      </div>
+      <img class="tcard__watermark" src="assets/logo-mark.png" alt="" aria-hidden="true">
+      <h3 class="tcard__title">SEASON 0 MARVEL RIVALS</h3>
+      <p class="tcard__desc">SEASON 0 MARVEL RIVALS DESCRIPTION PLACEHOLDER FOR LONG<br>DESCRIPTION 2 LINES LONG</p>
+      <p class="tcard__label">DETAILS</p>
+      <p class="tcard__meta">ENTRY FEE $50, PRIZE POOL $1,500,</p>
+      <button class="btn-register" type="button" data-modal="register" data-tournament="Season 0 Marvel Rivals">REGISTER</button>
+    </article>
+  </section>
+
+  <!-- ============================ GAMES =========================== -->
+  <section class="sec sec--games" id="games" aria-labelledby="gamesTitle">
+    <h2 class="sec__title sec__title--sm" id="gamesTitle">GAMES (SCROLL WHEEL)</h2>
+
+    <div class="gamestrip" id="gameStrip" tabindex="0" role="group" aria-label="Games, scroll horizontally">
+      <!-- game panels injected by app.js -->
+    </div>
+
+    <p class="games__lead">BASED OFF RIOT GAMES FRONT<br>PAGE GAME SECTION</p>
+    <p class="games__sub">CLICKABLE, ONCE CLICKED, HEADS TO THE GAME&rsquo;S PAGE</p>
+  </section>
+
+  <!-- ========================== BROADCAST ========================= -->
+  <section class="sec sec--broadcast" id="news" aria-labelledby="broadcastTitle">
+    <h2 class="big-title big-title--broadcast" id="broadcastTitle">WATCH THE<br>BROADCAST</h2>
+  </section>
+
+  <!-- =========================== JOIN ============================= -->
+  <section class="sec sec--join" id="join" aria-labelledby="joinTitle">
+    <h2 class="big-title big-title--join" id="joinTitle">JOIN THE TEAM</h2>
+  </section>
+
+  </main>
+
+  <!-- ========================== FOOTER ============================ -->
+  <footer class="sec sec--footer">
+    <span class="footer__rule footer__rule--top" aria-hidden="true"></span>
+
+    <a class="brand brand--footer" href="#home" aria-label="Invitational home">
+      <img class="brand__mark" src="assets/logo-mark.png" alt="">
+      <span class="brand__word">invitational</span>
+    </a>
+
+    <nav class="fcol fcol--company" aria-labelledby="fcol1">
+      <h2 class="fcol__head" id="fcol1">COMPANY &amp; INFO</h2>
+      <ul>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Advertising</a></li>
+        <li><a href="#">Developers</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </nav>
+
+    <nav class="fcol fcol--games" aria-labelledby="fcol2">
+      <h2 class="fcol__head" id="fcol2">GAMES</h2>
+      <ul>
+        <li><a href="#">Fortnite</a></li>
+        <li><a href="#">Rocket League</a></li>
+        <li><a href="#">Valorant</a></li>
+        <li><a href="#">Rainbow Six Siege</a></li>
+        <li><a href="#">Apex Legends</a></li>
+        <li><a href="#">The Finals</a></li>
+        <li><a href="#">Halo</a></li>
+        <li><a href="#">battlefield</a></li>
+        <li><a href="#">Overwatch</a></li>
+        <li><a href="#">Marvel Rivals</a></li>
+        <li><a href="#">Call of Duty</a></li>
+        <li><a href="#">League of Legends</a></li>
+      </ul>
+    </nav>
+
+    <nav class="fcol fcol--help" aria-labelledby="fcol3">
+      <h2 class="fcol__head" id="fcol3">HELP &amp; RESOURCES</h2>
+      <ul>
+        <li><a href="#">Support</a></li>
+        <li><a href="#">Anti-Cheat</a></li>
+        <li><a href="#">Guidelines</a></li>
+        <li><a href="#">Mobile App</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">News</a></li>
+      </ul>
+    </nav>
+
+    <span class="footer__rule footer__rule--bottom" aria-hidden="true"></span>
+    <p class="footer__socials">SOCIALS</p>
+    <p class="footer__copy">Copyright</p>
+  </footer>
+
+</div><!-- /.stage -->
+
+<!-- ============================ MODALS ============================ -->
+<div class="modal" id="modal" hidden>
+  <div class="modal__scrim" data-close></div>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal__x" type="button" data-close aria-label="Close">&times;</button>
+    <h2 class="modal__title" id="modalTitle">SIGN IN</h2>
+    <p class="modal__body" id="modalBody">Sign in to register for tournaments, follow teams and save your schedule.</p>
+    <form class="modal__form" id="modalForm">
+      <label class="sr-only" for="mEmail">Email</label>
+      <input id="mEmail" type="email" placeholder="EMAIL" required>
+      <label class="sr-only" for="mPass">Password</label>
+      <input id="mPass" type="password" placeholder="PASSWORD" required>
+      <button class="modal__submit" type="submit">CONTINUE</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

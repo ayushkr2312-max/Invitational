@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "orig",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8811",
+        "--directory",
+        "C:/Users/globa/AppData/Local/Temp/claude/C--Users-globa-Downloads-Invitational/69d46667-5394-4c1b-ae2d-84f6ea0b460b/scratchpad/orig"
+      ],
+      "port": 8811
+    },
+    {
+      "name": "app",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8812",
+        "--directory",
+        "C:/Users/globa/Downloads/Invitational"
+      ],
+      "port": 8812
+    }
+  ]
+}
